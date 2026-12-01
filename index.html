@@ -164,9 +164,7 @@
         }
 
         .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-            gap: 20px;
+            display: block;
         }
 
         .service {
@@ -203,6 +201,14 @@
 
         .details p {
             margin-bottom: 12px;
+        }
+
+        .hours-card {
+            background: #1f2937;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
         }
 
         .phone-line {
@@ -291,13 +297,31 @@
             text-align: center;
             font-size: .95rem;
         }
+
+        .shop-image {
+            display: block;
+            width: 100%;
+            max-width: 1200px;
+            height: auto;
+            margin: 2rem auto;
+            border-radius: 8px;
+        }
+
+        .brands {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--deep);
+        }
     </style>
 </head>
 <body>
 
     <header>
         <div class="wrap">
-            <a class="logo" href="#top">Paradise Garden <span>Mower Sales &amp; Service</span></a>
+            <a class="logo" href="#top">Paradise Garden <span>Mower Equipment Sales &amp; Service</span></a>
             <a class="phone" href="tel:9098838062">909-883-8062</a>
         </div>
     </header>
@@ -306,7 +330,7 @@
         <div class="hero">
             <div class="wrap">
                 <h1>Where the grass is greener.</h1>
-                <p>Mower sales, repairs on all brands, and landscaping for San Bernardino homes and businesses.</p>
+                <p>Mower equipment sales all brands, and landscaping for San Bernardino homes and businesses.</p>
                 <img class="hero-image" src="Paradise Garden Logo.jpg" alt="Paradise Garden logo">
                 <div class="btns">
                     <a class="btn" href="#contact">Get a free quote</a>
@@ -319,10 +343,9 @@
             <div class="wrap">
                 <h2>What we do</h2>
                 <div class="services">
-                    <div class="service"><h3>Mower repair</h3><p>We repair all brands: push mowers, riding mowers, trimmers, and blowers.</p></div>
-                    <div class="service"><h3>Mower sales</h3><p>Quality equipment for homeowners and landscapers.</p></div>
-                    <div class="service"><h3>Lawn mowing</h3><p>Clean cuts, sharp edges, and tidy yards.</p></div>
-                    <div class="service"><h3>Landscaping</h3><p>All your landscaping needs, from cleanups to full yard care.</p></div>
+                    <div class="service"><h3>Motor Equipment Sales</h3><p>Quality equipment for homeowners and landscapers.</p></div>
+                    <img src="37787.jpg" alt="Echo and Shindaiwa outdoor power equipment displayed in the shop" class="shop-image">
+                    <div class="brands" aria-label="Equipment brands"><span>ECHO</span><span>Shindaiwa</span></div>
                 </div>
             </div>
         </section>
@@ -342,6 +365,7 @@
                         <p><strong>Call or text</strong><br><span class="phone-line"><a href="tel:9098838062">909-883-8062</a><img src="Paradise Garden Logo.jpg" alt="Paradise Garden logo"></span></p>
                         <p><strong>Email</strong><br><a href="mailto:paradisegardenmower@gmail.com">paradisegardenmower@gmail.com</a></p>
                         <p><strong>Shop</strong><br><a href="https://www.google.com/maps/search/?api=1&query=1110+E+Highland+Ave+San+Bernardino+CA+92404" target="_blank" rel="noopener">1110 E. Highland Ave.<br>San Bernardino, CA 92404</a></p>
+                        <p class="hours-card"><strong>Hours</strong><br>Monday-Friday: 8 AM-5 PM<br>Saturday: 8 AM-2 PM<br>Sunday: Closed</p>
                     </div>
 
                     <form id="quote-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
@@ -365,8 +389,6 @@
                             <select id="service" name="service">
                                 <option>Mower repair</option>
                                 <option>Mower sales</option>
-                                <option>Lawn mowing</option>
-                                <option>Landscaping</option>
                                 <option>Other</option>
                             </select>
                         </div>
